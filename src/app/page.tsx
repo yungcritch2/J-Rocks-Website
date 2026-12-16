@@ -68,7 +68,7 @@ const galleryItems = [
   { title: "Custom Name Pendant", category: "Pendants" },
   { title: "Princess Cut Solitaire Ring", category: "Rings", image: "/Open Art Ring Photo 2.png" },
   { title: "Oval Solitaire Claw Ring", category: "Rings", image: "/OpenAI Oval shape Ring Claw 1.png" },
-  { title: "Gold Rope Chain", category: "Chains" },
+  { title: "7CT Tennis Bracelet", category: "Bracelets", image: "/7CT Tennis Bracelet .png" },
   { title: "Heart Locket Pendant", category: "Pendants" },
 ];
 
