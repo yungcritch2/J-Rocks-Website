@@ -79,27 +79,37 @@ export default function AboutContent() {
               </h2>
               <div className="space-y-4 text-sm font-light text-gray-warm leading-relaxed">
                 <p>
-                  What started as a deep fascination with metalwork and gemstones has grown into a
-                  full-service custom jewelry studio. J Rock&apos;s Custom Jewelry was founded on
-                  the idea that everyone deserves a piece of jewelry that truly reflects who they
-                  are.
+                  What started as a personal passion for collecting gemstones, and admiring the art
+                  of creating different pieces. I have grown into a full-service custom jewelry
+                  studio. Which is something I wanted to do for a while now — J Rock&apos;s Custom
+                  Jewelry.
                 </p>
                 <p>
-                  We don&apos;t believe in cookie-cutter designs or mass production. Every piece
-                  we create begins with a conversation — understanding your story, your style, and
-                  the meaning behind what you want to wear. From there, we design, refine, and
-                  handcraft a piece that is entirely yours.
+                  I believe jewelry should be as unique as the person wearing it. It&apos;s more
+                  than gold or diamonds — it&apos;s a way to tell a story, capture a memory, and
+                  celebrate life&apos;s meaningful moments.
                 </p>
                 <p>
-                  Our studio works with the finest materials — solid gold, platinum, ethically
-                  sourced diamonds, and premium gemstones — to ensure every creation meets the
-                  highest standards of quality and durability. We take immense pride in our
-                  craft, treating every commission as a work of art.
+                  Every piece should have a purpose and a personal touch. That&apos;s why every
+                  custom creation starts with a conversation. I take the time to understand your
+                  vision, your style, and the meaning behind what you want to create. From the
+                  first idea to the final polish, I&apos;m personally involved in bringing that
+                  vision to life.
                 </p>
                 <p>
-                  Whether you&apos;re celebrating a milestone, honoring a loved one, or simply
-                  expressing your individuality, we&apos;re here to make it happen. At J Rock&apos;s,
-                  your vision is our blueprint.
+                  I take great pride in working with quality materials, including solid gold,
+                  platinum, ethically sourced diamonds, and carefully selected gemstones. Every
+                  detail matters to me, and I approach each project with the same level of care,
+                  dedication, and craftsmanship I&apos;d want for something of my own.
+                </p>
+                <p>
+                  Whether you&apos;re celebrating a milestone, creating something meaningful for
+                  someone you love, redesigning a family heirloom, or simply treating yourself to
+                  something special, I&apos;m here to make your idea a reality.
+                </p>
+                <p>
+                  Welcome to J Rock&apos;s Custom Jewelry, where your vision inspires the design,
+                  and every piece tells a story.
                 </p>
               </div>
             </motion.div>
