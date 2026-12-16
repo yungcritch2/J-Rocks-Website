@@ -13,8 +13,21 @@ const categories = [
     title: "Custom Pendants",
     description: "Pendants that carry your story.",
     icon: (
-      <svg className="w-8 h-8" fill="none" stroke="currentColor" viewBox="0 0 24 24">
-        <path strokeLinecap="round" strokeLinejoin="round" strokeWidth={1} d="M4.318 6.318a4.5 4.5 0 000 6.364L12 20.364l7.682-7.682a4.5 4.5 0 00-6.364-6.364L12 7.636l-1.318-1.318a4.5 4.5 0 00-6.364 0z" />
+      // Traced from public/gemstone-pendant-solid-accessory-icon-vector.jpg so it can use the theme color
+      <svg className="w-9 h-9" viewBox="130 110 720 760" fill="currentColor" aria-hidden="true">
+        <defs>
+          <mask id="pendant-icon-facets">
+            <polygon points="405,322 575,322 705,452 705,715 575,855 405,855 275,715 275,452" fill="white" />
+            <g fill="none" stroke="black" strokeWidth={26} strokeLinejoin="round">
+              <polygon points="445,438 535,438 600,503 600,672 535,738 445,738 380,672 380,503" />
+              <path d="M445,438 L405,322 M535,438 L575,322 M600,503 L705,452 M600,672 L705,715 M535,738 L575,855 M445,738 L405,855 M380,672 L275,715 M380,503 L275,452" />
+            </g>
+          </mask>
+        </defs>
+        {/* Bail */}
+        <path d="M440,127 H540 a8,8 0 0 1 8,9 L514,292 a10,10 0 0 1 -10,8 H476 a10,10 0 0 1 -10,-8 L432,136 a8,8 0 0 1 8,-9 Z" />
+        {/* Faceted gemstone */}
+        <rect x="270" y="318" width="440" height="542" mask="url(#pendant-icon-facets)" />
       </svg>
     ),
   },
