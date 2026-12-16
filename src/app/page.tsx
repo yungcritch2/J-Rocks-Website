@@ -67,7 +67,7 @@ const galleryItems = [
   { title: "Diamond Cuban Link", category: "Chains" },
   { title: "Custom Name Pendant", category: "Pendants" },
   { title: "Princess Cut Solitaire Ring", category: "Rings", image: "/Open Art Ring Photo 2.png" },
-  { title: "Iced Tennis Bracelet", category: "Bracelets" },
+  { title: "Oval Solitaire Claw Ring", category: "Rings", image: "/OpenAI Oval shape Ring Claw 1.png" },
   { title: "Gold Rope Chain", category: "Chains" },
   { title: "Heart Locket Pendant", category: "Pendants" },
 ];

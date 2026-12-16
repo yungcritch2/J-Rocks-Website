@@ -15,7 +15,7 @@ const allPieces = [
   { title: "Heart Locket Pendant", category: "Pendants" },
   { title: "Diamond Cross Pendant", category: "Pendants" },
   { title: "Princess Cut Solitaire Ring", category: "Rings", image: "/Open Art Ring Photo 2.png" },
-  { title: "Custom Engagement Ring", category: "Rings" },
+  { title: "Oval Solitaire Claw Ring", category: "Rings", image: "/OpenAI Oval shape Ring Claw 1.png" },
   { title: "Diamond Pinky Ring", category: "Rings" },
   { title: "Iced Tennis Bracelet", category: "Bracelets" },
   { title: "Gold Cuff Bracelet", category: "Bracelets" },
