@@ -11,7 +11,7 @@ const allPieces = [
   { title: "Diamond Cuban Link Chain", category: "Chains" },
   { title: "Gold Rope Chain", category: "Chains" },
   { title: "Platinum Franco Chain", category: "Chains" },
-  { title: "Custom Name Pendant", category: "Pendants" },
+  { title: "Tanzanite Diamond Halo Pendant", category: "Pendants", image: "/Tanzanite W Diamond halo Pendant.png" },
   { title: "Heart Locket Pendant", category: "Pendants" },
   { title: "Diamond Cross Pendant", category: "Pendants" },
   { title: "Princess Cut Solitaire Ring", category: "Rings", image: "/Open Art Ring Photo 2.png" },

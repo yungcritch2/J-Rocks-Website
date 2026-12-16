@@ -65,7 +65,7 @@ const processSteps = [
 
 const galleryItems = [
   { title: "Diamond Cuban Link", category: "Chains" },
-  { title: "Custom Name Pendant", category: "Pendants" },
+  { title: "Tanzanite Diamond Halo Pendant", category: "Pendants", image: "/Tanzanite W Diamond halo Pendant.png" },
   { title: "Princess Cut Solitaire Ring", category: "Rings", image: "/Open Art Ring Photo 2.png" },
   { title: "Oval Solitaire Claw Ring", category: "Rings", image: "/OpenAI Oval shape Ring Claw 1.png" },
   { title: "7CT Tennis Bracelet", category: "Bracelets", image: "/7CT Tennis Bracelet .png" },
