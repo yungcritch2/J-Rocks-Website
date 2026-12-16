@@ -2,6 +2,7 @@
 
 import { motion } from "framer-motion";
 import ContactForm from "@/components/ContactForm";
+import InstagramLink from "@/components/InstagramLink";
 
 const contactInfo = [
   {
@@ -34,10 +35,7 @@ const contactInfo = [
   },
 ];
 
-const socialLinks = [
-  { label: "Instagram", href: "#" },
-  { label: "TikTok", href: "#" },
-];
+const socialLinks = [{ label: "TikTok", href: "#" }];
 
 export default function ContactContent() {
   return (
@@ -116,6 +114,9 @@ export default function ContactContent() {
                   <h3 className="font-heading text-xl font-semibold text-charcoal mb-6">
                     Follow Us
                   </h3>
+                  <div className="mb-5">
+                    <InstagramLink tone="light" />
+                  </div>
                   <div className="flex flex-wrap gap-3">
                     {socialLinks.map((link) => (
                       <a

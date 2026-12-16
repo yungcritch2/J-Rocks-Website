@@ -1,4 +1,5 @@
 import Link from "next/link";
+import InstagramLink from "@/components/InstagramLink";
 
 const footerLinks = [
   { href: "/", label: "Home" },
@@ -8,10 +9,7 @@ const footerLinks = [
   { href: "/contact", label: "Contact" },
 ];
 
-const socialLinks = [
-  { href: "#", label: "Instagram" },
-  { href: "#", label: "TikTok" },
-];
+const socialLinks = [{ href: "#", label: "TikTok" }];
 
 export default function Footer() {
   return (
@@ -54,6 +52,9 @@ export default function Footer() {
               Follow Us
             </h4>
             <ul className="space-y-3">
+              <li>
+                <InstagramLink tone="dark" />
+              </li>
               {socialLinks.map((link) => (
                 <li key={link.label}>
                   <a
