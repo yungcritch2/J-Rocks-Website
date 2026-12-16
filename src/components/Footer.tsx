@@ -77,7 +77,7 @@ export default function Footer() {
               Contact
             </h4>
             <ul className="space-y-3 text-sm font-light text-gray-300">
-              <li>info@jrockscustomjewelry.com</li>
+              <li>jrocks.custom@gmail.com</li>
               <li>(555) 123-4567</li>
               <li>By Appointment Only</li>
             </ul>
