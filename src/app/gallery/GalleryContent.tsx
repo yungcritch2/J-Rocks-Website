@@ -16,7 +16,7 @@ const allPieces = [
   { title: "Pear Shape Diamond Pendant", category: "Pendants", image: "/Pear Shape Diamond Pendant 1.jpg" },
   { title: "Princess Cut Solitaire Ring", category: "Rings", image: "/Open Art Ring Photo 2.png" },
   { title: "Oval Solitaire Claw Ring", category: "Rings", image: "/OpenAI Oval shape Ring Claw 1.png" },
-  { title: "Diamond Pinky Ring", category: "Rings" },
+  { title: "Oval Diamond Hidden Halo Ring", category: "Rings", image: "/Oval Diamond Ring w Hidden Halo.jpg" },
   { title: "Red Garnet Earrings", category: "Earrings", image: "/Red Garnet Earrings.jpg" },
   { title: "7CT Tennis Bracelet", category: "Bracelets", image: "/7CT Tennis Bracelet .png" },
   { title: "Gold Cuff Bracelet", category: "Bracelets" },
