@@ -22,13 +22,17 @@ const allPieces = [
   { title: "Charm Link Bracelet", category: "Bracelets" },
 ];
 
-const filters = ["All", "Chains", "Pendants", "Rings", "Bracelets"];
+// Categories shown in the gallery. Add "Chains" back here to show chain pieces again.
+const filters = ["All", "Pendants", "Rings", "Bracelets"];
+
+const visiblePieces = allPieces.filter((p) => filters.includes(p.category));
 
 export default function GalleryContent() {
   const [active, setActive] = useState("All");
   const [lightbox, setLightbox] = useState<{ title: string; category: string; image?: string } | null>(null);
 
-  const filtered = active === "All" ? allPieces : allPieces.filter((p) => p.category === active);
+  const filtered =
+    active === "All" ? visiblePieces : visiblePieces.filter((p) => p.category === active);
 
   return (
     <>
