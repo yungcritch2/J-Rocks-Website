@@ -10,15 +10,6 @@ import ProcessStep from "@/components/ProcessStep";
 
 const categories = [
   {
-    title: "Custom Chains",
-    description: "Statement chains designed to stand out.",
-    icon: (
-      <svg className="w-8 h-8" fill="none" stroke="currentColor" viewBox="0 0 24 24">
-        <path strokeLinecap="round" strokeLinejoin="round" strokeWidth={1} d="M13.828 10.172a4 4 0 00-5.656 0l-4 4a4 4 0 105.656 5.656l1.102-1.101m-.758-4.899a4 4 0 005.656 0l4-4a4 4 0 00-5.656-5.656l-1.1 1.1" />
-      </svg>
-    ),
-  },
-  {
     title: "Custom Pendants",
     description: "Pendants that carry your story.",
     icon: (
@@ -64,7 +55,6 @@ const processSteps = [
 ];
 
 const galleryItems = [
-  { title: "Diamond Cuban Link", category: "Chains" },
   { title: "Tanzanite Diamond Halo Pendant", category: "Pendants", image: "/Tanzanite W Diamond halo Pendant.png" },
   { title: "Princess Cut Solitaire Ring", category: "Rings", image: "/Open Art Ring Photo 2.png" },
   { title: "Oval Solitaire Claw Ring", category: "Rings", image: "/OpenAI Oval shape Ring Claw 1.png" },
@@ -206,10 +196,10 @@ export default function HomePage() {
           <SectionHeading
             label="What We Create"
             title="Custom Categories"
-            subtitle="From chains to rings, every piece is designed from scratch and built around your personal style."
+            subtitle="From pendants to rings, every piece is designed from scratch and built around your personal style."
           />
 
-          <div className="grid grid-cols-1 sm:grid-cols-2 lg:grid-cols-3 gap-8 max-w-5xl mx-auto">
+          <div className="grid grid-cols-1 sm:grid-cols-2 gap-8 max-w-3xl mx-auto">
             {categories.map((cat, i) => (
               <motion.div
                 key={cat.title}
@@ -270,15 +260,19 @@ export default function HomePage() {
             subtitle="A glimpse into the custom creations we've brought to life for our clients."
           />
 
-          <div className="grid grid-cols-1 sm:grid-cols-2 lg:grid-cols-3 gap-6">
+          <div className="flex flex-wrap justify-center gap-6">
             {galleryItems.map((item, i) => (
-              <GalleryCard
+              <div
                 key={item.title}
-                title={item.title}
-                category={item.category}
-                image={item.image}
-                index={i}
-              />
+                className="w-full sm:w-[calc(50%-12px)] lg:w-[calc(33.333%-16px)]"
+              >
+                <GalleryCard
+                  title={item.title}
+                  category={item.category}
+                  image={item.image}
+                  index={i}
+                />
+              </div>
             ))}
           </div>
 
