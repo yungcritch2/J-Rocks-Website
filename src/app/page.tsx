@@ -60,6 +60,7 @@ const galleryItems = [
   { title: "Oval Solitaire Claw Ring", category: "Rings", image: "/OpenAI Oval shape Ring Claw 1.png" },
   { title: "7CT Tennis Bracelet", category: "Bracelets", image: "/7CT Tennis Bracelet .png" },
   { title: "Custom Diamond JR Pendant", category: "Pendants", image: "/Custom Diamond Pendant JR.jpg" },
+  { title: "Pear Shape Diamond Pendant", category: "Pendants", image: "/Pear Shape Diamond Pendant.png" },
 ];
 
 const testimonials = [
