@@ -10,9 +10,7 @@ const footerLinks = [
 
 const socialLinks = [
   { href: "#", label: "Instagram" },
-  { href: "#", label: "Facebook" },
   { href: "#", label: "TikTok" },
-  { href: "#", label: "Pinterest" },
 ];
 
 export default function Footer() {
