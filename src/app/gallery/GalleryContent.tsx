@@ -12,7 +12,7 @@ const allPieces = [
   { title: "Gold Rope Chain", category: "Chains" },
   { title: "Platinum Franco Chain", category: "Chains" },
   { title: "Tanzanite Diamond Halo Pendant", category: "Pendants", image: "/Tanzanite W Diamond halo Pendant.png" },
-  { title: "Heart Locket Pendant", category: "Pendants" },
+  { title: "Custom Diamond JR Pendant", category: "Pendants", image: "/Custom Diamond Pendant JR.jpg" },
   { title: "Diamond Cross Pendant", category: "Pendants" },
   { title: "Princess Cut Solitaire Ring", category: "Rings", image: "/Open Art Ring Photo 2.png" },
   { title: "Oval Solitaire Claw Ring", category: "Rings", image: "/OpenAI Oval shape Ring Claw 1.png" },

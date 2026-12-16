@@ -59,7 +59,7 @@ const galleryItems = [
   { title: "Princess Cut Solitaire Ring", category: "Rings", image: "/Open Art Ring Photo 2.png" },
   { title: "Oval Solitaire Claw Ring", category: "Rings", image: "/OpenAI Oval shape Ring Claw 1.png" },
   { title: "7CT Tennis Bracelet", category: "Bracelets", image: "/7CT Tennis Bracelet .png" },
-  { title: "Heart Locket Pendant", category: "Pendants" },
+  { title: "Custom Diamond JR Pendant", category: "Pendants", image: "/Custom Diamond Pendant JR.jpg" },
 ];
 
 const testimonials = [
