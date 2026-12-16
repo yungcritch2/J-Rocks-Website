@@ -64,9 +64,9 @@ const galleryItems = [
 
 const testimonials = [
   {
-    quote: "J Rock turned my rough sketch into the most incredible chain I've ever owned. The attention to detail was unreal. This is my go-to jeweler for life.",
-    name: "Marcus T.",
-    piece: "Custom Cuban Link Chain",
+    quote: "I brought J Rock a photo of my grandmother's earrings and asked for something that felt like her. The pair he made sparkles in every light, and I wear them almost every day.",
+    name: "Jasmine K.",
+    piece: "Custom Diamond Drop Earrings",
   },
   {
     quote: "I wanted something truly unique for my wife's anniversary gift. They designed a pendant that brought her to tears. Absolute perfection.",
