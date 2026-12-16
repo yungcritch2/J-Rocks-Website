@@ -36,7 +36,6 @@ const contactInfo = [
 
 const socialLinks = [
   { label: "Instagram", href: "#" },
-  { label: "Facebook", href: "#" },
   { label: "TikTok", href: "#" },
 ];
 
