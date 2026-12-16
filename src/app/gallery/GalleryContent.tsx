@@ -13,7 +13,7 @@ const allPieces = [
   { title: "Platinum Franco Chain", category: "Chains" },
   { title: "Tanzanite Diamond Halo Pendant", category: "Pendants", image: "/Tanzanite W Diamond halo Pendant.png" },
   { title: "Custom Diamond JR Pendant", category: "Pendants", image: "/Custom Diamond Pendant JR.jpg" },
-  { title: "Pear Shape Diamond Pendant", category: "Pendants", image: "/Pear Shape Diamond Pendant.png" },
+  { title: "Pear Shape Diamond Pendant", category: "Pendants", image: "/Pear Shape Diamond Pendant 1.jpg" },
   { title: "Princess Cut Solitaire Ring", category: "Rings", image: "/Open Art Ring Photo 2.png" },
   { title: "Oval Solitaire Claw Ring", category: "Rings", image: "/OpenAI Oval shape Ring Claw 1.png" },
   { title: "Diamond Pinky Ring", category: "Rings" },
