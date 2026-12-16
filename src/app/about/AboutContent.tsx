@@ -16,11 +16,6 @@ const values = [
       "We work directly with you — no middlemen, no generic processes. Your vision, your input, your piece. It's a true collaboration from start to finish.",
   },
   {
-    title: "Timeless Craftsmanship",
-    description:
-      "Our artisans combine traditional techniques with modern precision. The result is jewelry that looks stunning today and holds its beauty for generations.",
-  },
-  {
     title: "Meaningful Design",
     description:
       "We believe jewelry should carry meaning. Whether it marks a milestone, honors a memory, or simply expresses who you are — every piece tells a story.",
@@ -39,7 +34,7 @@ export default function AboutContent() {
             transition={{ duration: 0.8 }}
           >
             <span className="text-xs font-light tracking-[0.4em] uppercase text-gold mb-4 block">
-              Our Story
+              My Story
             </span>
             <h1 className="font-heading text-4xl sm:text-5xl lg:text-6xl font-semibold text-charcoal leading-tight mb-6">
               The Art of Making It Personal
@@ -121,7 +116,7 @@ export default function AboutContent() {
             subtitle="The principles that guide every piece we create."
           />
 
-          <div className="grid grid-cols-1 md:grid-cols-2 gap-8">
+          <div className="grid grid-cols-1 md:grid-cols-3 gap-8">
             {values.map((value, i) => (
               <motion.div
                 key={value.title}
