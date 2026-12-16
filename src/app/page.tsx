@@ -105,7 +105,7 @@ const whyChooseUs = [
   },
   {
     title: "Expert Craftsmanship",
-    description: "Decades of combined experience ensure every detail is executed with precision.",
+    description: "Years of combined experience ensure every detail is executed with precision.",
   },
   {
     title: "Personal Service",
