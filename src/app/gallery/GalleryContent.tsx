@@ -17,13 +17,14 @@ const allPieces = [
   { title: "Princess Cut Solitaire Ring", category: "Rings", image: "/Open Art Ring Photo 2.png" },
   { title: "Oval Solitaire Claw Ring", category: "Rings", image: "/OpenAI Oval shape Ring Claw 1.png" },
   { title: "Diamond Pinky Ring", category: "Rings" },
+  { title: "Red Garnet Earrings", category: "Earrings", image: "/Red Garnet Earrings.jpg" },
   { title: "7CT Tennis Bracelet", category: "Bracelets", image: "/7CT Tennis Bracelet .png" },
   { title: "Gold Cuff Bracelet", category: "Bracelets" },
   { title: "Charm Link Bracelet", category: "Bracelets" },
 ];
 
 // Categories shown in the gallery. Add "Chains" back here to show chain pieces again.
-const filters = ["All", "Pendants", "Rings", "Bracelets"];
+const filters = ["All", "Pendants", "Rings", "Earrings", "Bracelets"];
 
 const visiblePieces = allPieces.filter((p) => filters.includes(p.category));
 
