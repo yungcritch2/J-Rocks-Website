@@ -98,7 +98,6 @@ export default function ContactForm() {
             className={inputClasses}
           >
             <option value="">Select piece type</option>
-            <option value="chain">Custom Chain</option>
             <option value="pendant">Custom Pendant</option>
             <option value="ring">Custom Ring</option>
             <option value="bracelet">Custom Bracelet</option>
