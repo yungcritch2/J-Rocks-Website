@@ -4,13 +4,16 @@ import { readdirSync, readFileSync } from "node:fs";
 import { dirname, join } from "node:path";
 import { fileURLToPath } from "node:url";
 import postgres from "postgres";
+import { findDatabaseUrl } from "../src/db/url.mjs";
 
-const url = process.env.DATABASE_URL;
-if (!url) {
+const found = findDatabaseUrl();
+if (!found) {
   console.warn("[migrate] DATABASE_URL is not set: skipping. The public pages still build; the form, accounts and /admin need the database.");
   process.exit(0);
 }
 
+const { name, url } = found;
+console.log(`[migrate] using ${name}`); // the name only, never the value
 const dir = join(dirname(fileURLToPath(import.meta.url)), "..", "migrations");
 const sql = postgres(url, { max: 1, prepare: false, onnotice: () => {} });
 

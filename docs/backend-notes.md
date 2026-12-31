@@ -13,6 +13,7 @@ database. Email (Resend) is optional.
 | Area | Where | What it does |
 | --- | --- | --- |
 | Database | `src/db/index.ts`, `src/db/queries/*`, `migrations/*.sql` | One connection, one query file per concern. Plain SQL through `postgres`. |
+| Database setting | `src/db/url.mjs` | Reads `DATABASE_URL`, or the names Vercel may use instead (`POSTGRES_URL`, `<PREFIX>_DATABASE_URL`, `<PREFIX>_POSTGRES_URL`). |
 | Migrations | `scripts/migrate.mjs` | Runs any new `.sql` in `migrations/` before every build. To change the database, add `0002_*.sql`; never edit an applied file. |
 | Inquiry form | `src/components/ContactForm.tsx` -> `POST /api/inquiries` | Saves the inquiry and up to 4 photos, then emails the owner and the customer. |
 | Admin | `src/app/admin/(panel)/*`, actions in `(panel)/actions.ts` | Overview, Inquiries, Customers, Pop-ups, Subscribers, Settings. |

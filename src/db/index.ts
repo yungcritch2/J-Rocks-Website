@@ -1,15 +1,16 @@
 import postgres from "postgres";
+import { findDatabaseUrl } from "./url.mjs";
 
 // The one database connection. Kept on globalThis so dev reloads and warm
 // serverless copies reuse it instead of opening a new one each time.
 const holder = globalThis as unknown as { __jrSql?: ReturnType<typeof postgres> };
 
 export function dbConfigured(): boolean {
-  return Boolean(process.env.DATABASE_URL);
+  return findDatabaseUrl() !== null;
 }
 
 export function db() {
-  const url = process.env.DATABASE_URL;
+  const url = findDatabaseUrl()?.url;
   if (!url) throw new Error("DATABASE_URL is not set");
   holder.__jrSql ??= postgres(url, {
     max: 5,
