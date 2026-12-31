@@ -10,6 +10,7 @@ const navLinks = [
   { href: "/process", label: "Custom Process" },
   { href: "/about", label: "About" },
   { href: "/contact", label: "Contact" },
+  { href: "/account", label: "Account" },
 ];
 
 export default function Navbar() {
@@ -33,7 +34,7 @@ export default function Navbar() {
       <div className="max-w-7xl mx-auto px-6 lg:px-8">
         <div className="flex items-center justify-between h-20">
           {/* Logo */}
-          <Link href="/" className="flex items-center gap-2">
+          <Link href="/" className="flex items-center gap-2 whitespace-nowrap">
             <span className="font-heading text-2xl font-semibold tracking-wide text-charcoal">
               J Rock&apos;s
             </span>
@@ -43,7 +44,7 @@ export default function Navbar() {
           </Link>
 
           {/* Desktop Nav */}
-          <div className="hidden lg:flex items-center gap-8">
+          <div className="hidden lg:flex items-center gap-5 xl:gap-8 whitespace-nowrap">
             {navLinks.map((link) => (
               <Link
                 key={link.href}
@@ -55,7 +56,7 @@ export default function Navbar() {
             ))}
             <Link
               href="/contact"
-              className="ml-4 px-6 py-2.5 bg-charcoal text-white text-sm font-light tracking-wider uppercase hover:bg-gold transition-colors duration-300 rounded-sm"
+              className="ml-2 xl:ml-4 px-5 xl:px-6 py-2.5 bg-charcoal text-white text-sm font-light tracking-wider uppercase hover:bg-gold transition-colors duration-300 rounded-sm"
             >
               Start Your Piece
             </Link>

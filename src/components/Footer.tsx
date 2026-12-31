@@ -7,6 +7,8 @@ const footerLinks = [
   { href: "/process", label: "Custom Process" },
   { href: "/about", label: "About" },
   { href: "/contact", label: "Contact" },
+  { href: "/account", label: "Your Account" },
+  { href: "/privacy", label: "Privacy" },
 ];
 
 const socialLinks = [{ href: "#", label: "TikTok" }];

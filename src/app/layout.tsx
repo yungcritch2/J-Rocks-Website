@@ -2,6 +2,7 @@ import type { Metadata } from "next";
 import "./globals.css";
 import Navbar from "@/components/Navbar";
 import Footer from "@/components/Footer";
+import SiteFrame from "@/components/SiteFrame";
 
 export const metadata: Metadata = {
   title: {
@@ -45,9 +46,9 @@ export default function RootLayout({
         />
       </head>
       <body className="min-h-full flex flex-col marble-bg">
-        <Navbar />
-        <main className="flex-1">{children}</main>
-        <Footer />
+        <SiteFrame navbar={<Navbar />} footer={<Footer />}>
+          {children}
+        </SiteFrame>
       </body>
     </html>
   );

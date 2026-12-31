@@ -21,14 +21,18 @@ Avoid neon, flashy gradients, dark "streetwear" styling, and ecommerce clutter.
 - Tailwind CSS v4 (theme colors are in `src/app/globals.css`; there is no `tailwind.config` file)
 - Framer Motion for animation
 - Google Fonts loaded in `src/app/layout.tsx`: Cormorant Garamond (headings, `font-heading`) and Inter (body)
-- No backend, database, or environment variables. Every page is static.
+- Backend: Postgres through the `postgres` package, zod for input checks. The public pages are
+  still static; the form, accounts, pop-ups and `/admin` use the database. **Read
+  `docs/backend-notes.md` before changing any of it.** Environment variables are listed in
+  `.env.example`.
 
 ## Commands
 
 ```bash
 npm install
 npm run dev     # http://localhost:3000
-npm run build   # run before every push
+npm run build   # run before every push (also applies new database migrations)
+npm run db:migrate
 npm run lint
 ```
 
@@ -41,6 +45,9 @@ npm run lint
 | `/process` | `src/app/process/ProcessContent.tsx` | Five ordering steps and typical timelines |
 | `/about` | `src/app/about/AboutContent.tsx` | The owner's story and values |
 | `/contact` | `src/app/contact/ContactContent.tsx` | Inquiry form, contact details, social links |
+| `/account` | `src/app/account/` | Customer sign-up, sign-in and their own inquiries |
+| `/privacy` | `src/app/privacy/page.tsx` | What the site collects (starter text for the owner to review) |
+| `/admin` | `src/app/admin/` | Owner's dashboard: inquiries, customers, pop-ups, subscribers, settings |
 
 Each inner route's `page.tsx` holds its SEO metadata. Homepage and default metadata is in
 `src/app/layout.tsx`. Shared components are in `src/components/`.
@@ -52,7 +59,8 @@ Each inner route's `page.tsx` holds its SEO metadata. Homepage and default metad
   must match exactly, including spaces (`7CT Tennis Bracelet .png` has a space before `.png`).
 - **Homepage Featured Pieces:** `galleryItems` in `src/app/page.tsx`. The owner wants this kept at six.
 - **Gallery tabs:** `filters` in `GalleryContent.tsx`. A category missing from this list is also hidden from "All".
-- **Email and phone:** in both `Footer.tsx` and `ContactContent.tsx`.
+- **Email and phone:** in both `Footer.tsx` and `ContactContent.tsx`. The email is also in `src/lib/site-config.ts` (used by emails, the admin and the privacy page).
+- **Inquiry form choices** (piece types, budgets, timelines): `src/lib/inquiry-options.ts`.
 - **Instagram:** `src/components/InstagramLink.tsx`, used in the footer and on the contact page.
 
 ## What has been done
@@ -65,6 +73,8 @@ Each inner route's `page.tsx` holds its SEO metadata. Homepage and default metad
 - Added an Earrings gallery tab.
 - Rewrote the category, How It Works, and Why Choose copy; added the owner's own story to About.
 - Set the contact email to jrocks.custom@gmail.com and linked Instagram (@jrocks.jewelry).
+- Added the backend: the inquiry form saves to a database (with inspiration photos), an admin
+  at `/admin`, customer accounts at `/account`, pop-ups managed from the admin, a privacy page.
 
 ## Owner decisions to keep
 
@@ -81,8 +91,9 @@ Each inner route's `page.tsx` holds its SEO metadata. Homepage and default metad
 
 ## Before launch
 
-- [ ] **The inquiry form does not send or save anything.** `ContactForm.tsx` only shows a thank-you popup. The owner has postponed connecting it.
-- [ ] The inspiration image upload box is visual only.
+- [ ] **Connect the database and create the owner account** (see `SETUP.md`). Until `DATABASE_URL` is set, the form tells visitors to email instead.
+- [ ] Set up email (Resend) so new inquiries are emailed to the owner and password resets work.
+- [ ] Owner to read `/privacy` and adjust it to how the business handles customer details.
 - [ ] **Testimonials are made-up placeholders** under a subtitle that says "Real experiences from real clients". Replace them with real reviews or remove the section.
 - [ ] The phone number (555) 123-4567 is a placeholder.
 - [ ] TikTok links go nowhere (`#`).
